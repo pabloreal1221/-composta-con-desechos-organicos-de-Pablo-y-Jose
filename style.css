@@ -1,0 +1,224 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4fcf4; /* Un verde muy claro, casi blanco */
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #4CAF50; /* Verde vibrante */
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.8em;
+}
+
+header p {
+    font-size: 1.2em;
+    margin-top: 5px;
+}
+
+main {
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: #fff;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+    color: #2e7d32; /* Verde más oscuro */
+    font-size: 2em;
+    border-bottom: 2px solid #a5d6a7; /* Línea decorativa */
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #558b2f; /* Otro tono de verde */
+    font-size: 1.5em;
+    margin-top: 25px;
+}
+
+ul {
+    list-style-type: disc;
+    margin-left: 20px;
+}
+
+/* Estilos para las tarjetas de materiales */
+.material-container {
+    display: flex;
+    flex-wrap: wrap; /* Permite que las tarjetas se envuelvan en pantallas pequeñas */
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.material-card {
+    flex: 1; /* Permite que las tarjetas crezcan para llenar el espacio */
+    min-width: 300px; /* Ancho mínimo para que no se aprieten demasiado */
+    background-color: #f9f9f9;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.material-card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-top: 15px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.evitar {
+    background-color: #ffebee; /* Rojo muy claro para advertencia */
+    border: 1px solid #ef9a9a; /* Borde rojo */
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.evitar h3 {
+    color: #d32f2f; /* Rojo más oscuro */
+    margin-top: 0;
+}
+
+/* Estilos para las tarjetas de pasos del proceso */
+.paso-card {
+    display: flex;
+    flex-direction: column; /* Apila el contenido verticalmente */
+    align-items: center;
+    text-align: center;
+    background-color: #fcfcfc;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+.paso-card h3 {
+    color: #1b5e20;
+    margin-top: 0;
+    font-size: 1.8em;
+}
+
+.paso-card p {
+    max-width: 700px;
+    margin-bottom: 15px;
+}
+
+.process-img {
+    max-width: 90%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilos para la calculadora */
+#calculadora-cn {
+    text-align: center;
+}
+
+.calculator-box {
+    background-color: #e8f5e9; /* Un verde claro para la calculadora */
+    border: 1px solid #c8e6c9;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 500px;
+    margin: 20px auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+.calculator-box label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #388e3c;
+}
+
+.calculator-box input[type="number"] {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #a5d6a7;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+.calculator-box button {
+    background-color: #66bb6a; /* Verde botón */
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.calculator-box button:hover {
+    background-color: #43a047; /* Verde más oscuro al pasar el ratón */
+}
+
+#resultadoRatio {
+    margin-top: 20px;
+    font-size: 1.3em;
+    font-weight: bold;
+    color: #1b5e20;
+}
+
+.sugerencia {
+    font-size: 0.9em;
+    color: #757575;
+    margin-top: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    background-color: #388e3c; /* Verde del pie de página */
+    color: white;
+    font-size: 0.9em;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2em;
+    }
+    main {
+        margin: 15px auto;
+        padding: 0 15px;
+    }
+    h2 {
+        font-size: 1.8em;
+    }
+    .material-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .material-card {
+        min-width: unset; /* Elimina el ancho mínimo para que se ajuste mejor */
+        width: 100%; /* Ocupa todo el ancho disponible */
+    }
+}
